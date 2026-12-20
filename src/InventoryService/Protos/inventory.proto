@@ -1,7 +1,6 @@
 syntax = "proto3";
 
 option csharp_namespace = "InventoryService.Grpc";
-
 package inventory;
 
 service InventoryGrpc {
