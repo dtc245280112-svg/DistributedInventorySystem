@@ -11,8 +11,7 @@ builder.Logging.AddConsole();
 var app = builder.Build();
 
 // Địa chỉ của InventoryService đang chạy ở cổng 5291
-var inventoryServiceUrl = "http://localhost:5291";
-
+var inventoryServiceUrl = builder.Configuration["InventoryServiceUrl"] ?? "http://localhost:5291";
 // 1. API kiểm tra nhanh OrderService có đang sống không
 app.MapGet("/", () => "OrderService đang hoạt động!");
 
